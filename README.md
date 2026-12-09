@@ -36,11 +36,11 @@ Sou estudante e gosto bastante de tecnologia e programação. Estou sempre busca
   <a href="https://www.instagram.com/guilherme_fortes_stefani/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
-  <a href="mailto:SEU_EMAIL_AQUI">
+  <a href="mailto:guilhermefortes1108@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
 </div>
 
 ---
 
-*"Sempre aprendendo e colocando novas ideias em prática."* 🚀</WritingBlock
+*"Sempre aprendendo e colocando novas ideias em prática."* 🚀
